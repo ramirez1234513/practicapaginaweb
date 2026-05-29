@@ -1,0 +1,54 @@
+*{
+    padding: 0px;
+    margin: 10px;
+}
+html{
+    background-color: rgb(15, 15, 15);
+}
+body{
+    background-color: aqua;
+    height: 600px;
+    width: 1200px;
+    margin: auto;
+}
+header{
+ background-color: rgb(187, 219, 41);
+    height: 150px;
+    width: 1200px;
+    margin: 0px;
+}
+#logo{
+   background-color: rgb(88, 158, 42);
+    height: 150px;
+    width: 200px;
+    float: left;
+    margin: 0px; 
+}
+#video{
+  background-color: rgb(151, 15, 56);
+    height: 150px;
+    width: 600px;
+    float: left;
+    margin: 0px;  
+}
+#eslogan{
+   background-color: rgb(77, 20, 51);
+    height: 150px;
+    width: 100px;
+    float: left;
+    margin: 0px;  
+}
+nav{
+ background-color: rgb(16, 78, 54);
+    height: 100px;
+    width: 1200px;
+    float: left;
+    margin: 0px; 
+}
+main{
+   background-color: rgb(40, 50, 65);
+    height: 250px;
+    width: 1200px;
+    float: left;
+    margin: 0px; 
+}
